@@ -1,0 +1,23 @@
+{
+  "name": "prime-tables-findmypast",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oliver1334/prime-tables-findmypast.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Oliver1334/prime-tables-findmypast/issues"
+  },
+  "homepage": "https://github.com/Oliver1334/prime-tables-findmypast#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}

@@ -1,4 +1,10 @@
+const generatePrimes = require("../src/generatePrimes");
 
-test("placeholder test", () =>{
-    expect(true).toBe(true);
+
+
+describe("generatePrimes", () => {
+    test("The function returns an array", () =>{
+        expect(Array.isArray(generatePrimes())).toBe(true);
+    })
 })
+

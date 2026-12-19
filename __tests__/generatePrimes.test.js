@@ -13,4 +13,7 @@ describe("generatePrimes", () => {
   test("Returns array [2, 3, 5] when numberOfPrimes input is equal to 3", () => {
     expect(generatePrimes(3)).toEqual([2, 3, 5]);
   })
+  test("Returns the first 10 primes when numberOfPrimes input is equal to 10", () => {
+    expect(generatePrimes(10)).toEqual([2, 3, 5, 7, 11, 13, 17, 19, 23, 29]);
+  })
 });

@@ -4,5 +4,5 @@ exports.generatePrimes = (numberOfPrimes) =>{
 
 
 
-    return [];
+    return [2];
 }

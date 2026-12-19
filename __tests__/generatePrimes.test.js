@@ -1,10 +1,10 @@
 const { generatePrimes } = require("../src/generatePrimes");
 
-
-
 describe("generatePrimes", () => {
-    test("The function returns an array", () =>{
-        expect(Array.isArray(generatePrimes())).toBe(true);
-    })
-})
-
+  test("The function returns an array", () => {
+    expect(Array.isArray(generatePrimes())).toBe(true);
+  });
+  test("Returns array [2] when numberOfPrimes input is equal to 1", () => {
+    expect(generatePrimes(1)).toEqual([2]);
+  })
+});

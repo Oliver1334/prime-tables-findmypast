@@ -1,5 +1,5 @@
 
-exports.generatePrimes = (n) =>{
+exports.generatePrimes = (numberOfPrimes) =>{
 
 
 

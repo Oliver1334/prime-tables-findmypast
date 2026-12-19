@@ -4,7 +4,7 @@ exports.generatePrimes = (numberOfPrimes) => {
 
   while (arrayOfPrimes.length < numberOfPrimes) {
     let isPrime = true;
-    for (let i = 2; i <= numberToCheck - 1; i++) {
+    for (let i = 2; i * i <= numberToCheck; i++) {
       if (numberToCheck % i === 0) {
         isPrime = false;
         break;

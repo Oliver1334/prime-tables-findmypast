@@ -26,4 +26,14 @@ describe("formatPrimeTable", () => {
       ])
     ).toEqual("|  | 2| 3|\n| 2| 4| 6|\n| 3| 6| 9|");
   });
+  test("Returns the correct formatted string when input data array is for 3 prime numbers", () => {
+    expect(
+      formatPrimeTable([
+        ["", 2, 3, 5],
+        [2, 4, 6, 10],
+        [3, 6, 9, 15],
+        [5, 10, 15, 25],
+      ])
+    ).toEqual("|  | 2| 3| 5|\n| 2| 4| 6|10|\n| 3| 6| 9|15|\n| 5|10|15|25|");
+  });
 });

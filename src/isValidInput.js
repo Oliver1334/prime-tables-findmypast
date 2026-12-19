@@ -1,5 +1,6 @@
 exports.isValidInput = (userInput) =>{
+   const userInputNumber = Number(userInput);
 
 
-    return true;
+    return (Number.isInteger(userInputNumber) && userInputNumber >= 1);
 }

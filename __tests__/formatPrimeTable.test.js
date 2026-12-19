@@ -34,6 +34,16 @@ describe("formatPrimeTable", () => {
         [3, 6, 9, 15],
         [5, 10, 15, 25],
       ])
-    ).toEqual("|  | 2| 3| 5|\n| 2| 4| 6|10|\n| 3| 6| 9|15|\n| 5|10|15|25|");
+    ).toEqual("|   |  2|  3|  5|\n|  2|  4|  6| 10|\n|  3|  6|  9| 15|\n|  5| 10| 15| 25|");
   });
+  test("Pads every column to fit the widest number when numbers have different lengths", () => {
+    expect(
+      formatPrimeTable([
+        ["", 2, 11],
+        [2, 4, 22],
+        [11, 22, 121],
+      ])
+    ).toBe("|    |   2|  11|\n|   2|   4|  22|\n|  11|  22| 121|");
+  });
+
 });

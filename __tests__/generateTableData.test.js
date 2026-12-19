@@ -1,3 +1,4 @@
+const { generateTableData } = require("../src/generateTableData");
 
 describe("generateTableData", () => {
   test("When passed an array the function returns an array", () => {

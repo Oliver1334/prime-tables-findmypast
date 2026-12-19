@@ -7,13 +7,13 @@ exports.generatePrimes = (numberOfPrimes) => {
     for (let i = 2; i <= numberToCheck - 1; i++) {
       if (numberToCheck % i === 0) {
         isPrime = false;
+        break;
       }
     }
     if (isPrime) {
       arrayOfPrimes.push(numberToCheck);
     }
     numberToCheck++;
-    console.log("arrayOfPrimes =", arrayOfPrimes);
   }
 
   return arrayOfPrimes;

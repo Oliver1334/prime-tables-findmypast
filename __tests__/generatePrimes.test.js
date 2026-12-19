@@ -1,4 +1,4 @@
-const generatePrimes = require("../src/generatePrimes");
+const { generatePrimes } = require("../src/generatePrimes");
 
 
 

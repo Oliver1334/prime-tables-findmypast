@@ -1,0 +1,8 @@
+
+exports.generatePrimes = (n) =>{
+
+
+
+
+    return [];
+}

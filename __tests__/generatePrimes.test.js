@@ -6,5 +6,8 @@ describe("generatePrimes", () => {
   });
   test("Returns array [2] when numberOfPrimes input is equal to 1", () => {
     expect(generatePrimes(1)).toEqual([2]);
-  })
+  });
+  test("Returns array [2, 3] when numberOfPrimes input is equal to 2", () => {
+    expect(generatePrimes(2)).toEqual([2, 3]);
+  });
 });

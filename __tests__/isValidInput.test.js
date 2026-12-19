@@ -13,4 +13,10 @@ describe("isValidInput", () => {
     expect(isValidInput("-5")).toBe(false);
     expect(isValidInput("3.5")).toBe(false);
   });
+  test("Returns false for input that is not a number", () => {
+    expect(isValidInput("eight")).toBe(false);
+    expect(isValidInput(";")).toBe(false);
+    expect(isValidInput("1 0")).toBe(false);
+    expect(isValidInput("")).toBe(false);
+  });
 });

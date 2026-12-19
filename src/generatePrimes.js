@@ -1,8 +1,11 @@
+exports.generatePrimes = (numberOfPrimes) => {
+  const arrayOfPrimes = [];
 
-exports.generatePrimes = (numberOfPrimes) =>{
+  let count = 0;
+  while (count < numberOfPrimes) {
+    arrayOfPrimes.push(count + 2);
+    count++;
+  }
 
-
-
-
-    return [2];
-}
+  return arrayOfPrimes;
+};

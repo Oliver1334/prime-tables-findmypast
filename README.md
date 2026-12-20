@@ -50,7 +50,7 @@ npm test
 ## What I would do with more time
 
 * Look for further ways to improve the efficiency of my prime algorithm by reducing the number of checks it makes.
-* Research other ways of mathematical ways of identifying prime numbers, that could lead to using a different algorithm altogether.
+* Research other mathematical ways of identifying prime numbers, that could lead to using a different algorithm altogether.
 * Look into making the `generatePrimes` function skip even numbers, as every even number after 2 is a multiple of 2 and therefore not prime.
 * Look into more accurate tests on performance and efficiency.
 * Set an upper limit on N, as it is a console application and larger number inputs cannot be displayed correctly on a standard screen.
